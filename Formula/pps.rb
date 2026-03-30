@@ -3,6 +3,8 @@ class Pps < Formula
   homepage "https://github.com/AI1411/portpeek"
   version "0.0.0"
 
+  depends_on :macos
+
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/AI1411/portpeek/releases/download/v#{version}/pps-aarch64-macos.tar.gz"
@@ -15,5 +17,9 @@ class Pps < Formula
 
   def install
     bin.install "pps"
+  end
+
+  test do
+    assert_predicate bin/"pps", :exist?
   end
 end

@@ -1,8 +1,9 @@
 class Repodna < Formula
   desc "Find duplicate code and circular imports"
   homepage "https://github.com/AI1411/repodna"
-  url "https://github.com/AI1411/repodna.git", revision: "db945878d2cd5231cb8a93c5ac96de7d1b0932dd"
+  url "https://github.com/AI1411/repodna.git", revision: "283b38213e4f3cdacbd9846c76ce76228ab9f246"
   version "0.1.0"
+  revision 1
 
   depends_on arch: :arm64
   depends_on macos: :sequoia

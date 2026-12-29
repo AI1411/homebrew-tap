@@ -1,8 +1,9 @@
 class Envdiff < Formula
   desc "Compare dotenv files without displaying their values"
   homepage "https://github.com/AI1411/envdiff"
-  url "https://github.com/AI1411/envdiff.git", revision: "e74335c3f227ec6978e1e126d8a1e1d02c4d07a6"
+  url "https://github.com/AI1411/envdiff.git", revision: "5f6b5458ce0cdd160947eca47ef6e876cda4bb81"
   version "0.1.0"
+  revision 1
 
   depends_on arch: :arm64
   depends_on macos: :sequoia

@@ -1,8 +1,9 @@
 class Mockly < Formula
   desc "Serve local mock APIs from JSON and OpenAPI examples"
   homepage "https://github.com/AI1411/mockly"
-  url "https://github.com/AI1411/mockly.git", revision: "da7c4e233d656bafb3254b4ddb1be94f92043ab6"
+  url "https://github.com/AI1411/mockly.git", revision: "266387f51b54b8b215bc199b2f5d1670a0b81be1"
   version "0.1.0"
+  revision 1
 
   depends_on arch: :arm64
   depends_on macos: :sequoia

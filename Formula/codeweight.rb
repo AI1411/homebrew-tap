@@ -1,8 +1,9 @@
 class Codeweight < Formula
   desc "Measure Node.js dependency sizes and version overlap"
   homepage "https://github.com/AI1411/codeweight"
-  url "https://github.com/AI1411/codeweight.git", revision: "36d014e5ca1125c48315accadc086c9460ce1442"
+  url "https://github.com/AI1411/codeweight.git", revision: "9ee2a45fe8c64fe79b613059e56fc6cd1dc52992"
   version "0.1.0"
+  revision 1
 
   depends_on arch: :arm64
   depends_on macos: :sequoia

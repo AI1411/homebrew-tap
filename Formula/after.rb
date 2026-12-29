@@ -1,8 +1,9 @@
 class After < Formula
   desc "Report filesystem changes after a command"
   homepage "https://github.com/AI1411/after"
-  url "https://github.com/AI1411/after.git", revision: "d3e9200356e076ae99475308bae847ef58513a14"
+  url "https://github.com/AI1411/after.git", revision: "8dd74346ba28c3274011049d66193038301b3df5"
   version "0.1.0"
+  revision 1
 
   depends_on arch: :arm64
   depends_on macos: :sequoia

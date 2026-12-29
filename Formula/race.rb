@@ -1,8 +1,9 @@
 class Race < Formula
   desc "Run shell commands concurrently or benchmark them"
   homepage "https://github.com/AI1411/race"
-  url "https://github.com/AI1411/race.git", revision: "9618717a7f4443f8ecbb87f2f59ac8963ad858c2"
+  url "https://github.com/AI1411/race.git", revision: "b693e9bab92df6d3a8ddfefa4c7f547986ddc62f"
   version "0.1.0"
+  revision 1
 
   depends_on arch: :arm64
   depends_on macos: :sequoia

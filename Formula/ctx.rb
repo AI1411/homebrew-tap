@@ -1,8 +1,9 @@
 class Ctx < Formula
   desc "Pack selected project files into a token budget"
   homepage "https://github.com/AI1411/ctx"
-  url "https://github.com/AI1411/ctx.git", revision: "8ee3a46317e0a287365a256ba9e8292a828cb3fe"
+  url "https://github.com/AI1411/ctx.git", revision: "9bea99d52927a161ad03e01b556eb0a57be3bd78"
   version "0.1.0"
+  revision 1
 
   depends_on arch: :arm64
   depends_on macos: :sequoia

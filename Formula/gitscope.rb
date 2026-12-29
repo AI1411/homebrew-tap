@@ -1,8 +1,9 @@
 class Gitscope < Formula
   desc "Analyze files that change together in Git"
   homepage "https://github.com/AI1411/gitscope"
-  url "https://github.com/AI1411/gitscope.git", revision: "31be53859a1e5c3647b0994fe91b880dd2730121"
+  url "https://github.com/AI1411/gitscope.git", revision: "855f02495eb61c02a0f56164349f698520731c91"
   version "0.1.0"
+  revision 1
 
   depends_on arch: :arm64
   depends_on macos: :sequoia

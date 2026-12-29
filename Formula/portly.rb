@@ -1,8 +1,9 @@
 class Portly < Formula
   desc "Inspect local TCP listeners"
   homepage "https://github.com/AI1411/portly"
-  url "https://github.com/AI1411/portly.git", revision: "676c2c59dc1481678f69420988a644c9469b3fe9"
+  url "https://github.com/AI1411/portly.git", revision: "af5adb58ffd70a1a46a30542bfe5e4a28146554b"
   version "0.1.0"
+  revision 1
 
   depends_on arch: :arm64
   depends_on macos: :sequoia

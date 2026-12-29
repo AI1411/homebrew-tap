@@ -1,8 +1,9 @@
 class Devtime < Formula
   desc "Estimate daily and weekly development time"
   homepage "https://github.com/AI1411/devtime"
-  url "https://github.com/AI1411/devtime.git", revision: "f5b3b38dad8febb856fa90bd644247de3d12ccba"
+  url "https://github.com/AI1411/devtime.git", revision: "39e61056ce73d4b35899a6a3c464544bf303879b"
   version "0.1.0"
+  revision 1
 
   depends_on arch: :arm64
   depends_on macos: :sequoia

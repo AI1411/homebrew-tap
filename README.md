@@ -34,6 +34,18 @@ brew install ai1411/tap/{repodna,ctx,after,portly,mockly,devtime,envdiff,gitscop
 repodna、ctx、codeweight は Tree-sitter と TypeScript 文法、mockly は PyYAML を各ツール内に展開します。
 ユーザーの Python 環境への pip インストールは不要です。
 
+## 端末の画面ツール
+
+```sh
+brew install ai1411/tap/devdeck
+```
+
+| ツール | 用途 |
+| --- | --- |
+| [devdeck](https://github.com/AI1411/devdeck) | 開発用のプロセス、ログ、テスト、Webhook、DB を1画面で扱う |
+
+対象の環境は上の CLI ツールと同じです。Blood 0.0.26 はビルド時にのみ使用し、Python は使いません。
+
 ## その他
 
 - [pps](https://github.com/AI1411/portpeek) は独立した既存の Formula です。
